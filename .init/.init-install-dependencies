@@ -1,0 +1,4 @@
+{
+    "command": "./gradlew dependencies",
+    "working_directory": "/home/kavia/workspace/code-generation/simple-to-do-list-app-194708-194717/android_frontend"
+}
